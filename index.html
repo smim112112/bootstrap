@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<!-- Bootstrap 5 CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background-color:#0f1117;
+    color:white;
+}
+.highlight{
+    color:#00f5d4;
+}
+.section-title{
+    color:#00f5d4;
+}
+.card-custom{
+    background-color:#161b22;
+    border:1px solid #222;
+}
+.btn-custom{
+    background-color:#00f5d4;
+    color:black;
+}
+footer{
+    border-top:1px solid #222;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-5">
+    <a class="navbar-brand highlight fw-bold" href="#">S Mim</a>
+    <div class="collapse navbar-collapse justify-content-end">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            <li class="nav-item">
+                <a class="btn btn-custom btn-sm ms-2" href="#">Resume</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="container py-5">
+    <div class="row align-items-center">
+        
+        <div class="col-md-6">
+            <h2 class="highlight">HI !</h2>
+            <h1 class="fw-bold">I'M <span class="highlight">Sanjida Akter Mim</span></h1>
+            <h5>Web Developer | React Developer | Programmer</h5>
+            <p class="text-secondary">
+                I am passionate about web development and love learning new technologies.
+            </p>
+            <button class="btn btn-custom">Hire Me</button>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <img src="images/semi_formal.jpg" class="img-fluid rounded" alt="profile">
+        </div>
+
+    </div>
+</div>
+
+<!-- Portfolio Section -->
+<div class="container py-5">
+    <h3 class="section-title text-center mb-4">Portfolio</h3>
+
+    <div class="card card-custom mb-4 p-3">
+        <div class="row align-items-center">
+            <div class="col-md-4">
+                <img src="images/Div [carouselExampleAutoplaying].png" class="img-fluid">
+            </div>
+            <div class="col-md-8">
+                <h5 class="highlight">Online University</h5>
+                <p class="text-secondary">Responsive university website using React & Bootstrap.</p>
+                <button class="btn btn-sm btn-outline-light">React</button>
+                <button class="btn btn-sm btn-outline-light">Bootstrap</button>
+                <button class="btn btn-sm btn-outline-light">Node</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card card-custom p-3">
+        <div class="row align-items-center">
+            <div class="col-md-4">
+                <img src="images/Div [carouselExampleAutoplaying] (1).png" class="img-fluid">
+            </div>
+            <div class="col-md-8">
+                <h5 class="highlight">Online University 2</h5>
+                <p class="text-secondary">Full stack university website with authentication.</p>
+                <button class="btn btn-sm btn-outline-light">MongoDB</button>
+                <button class="btn btn-sm btn-outline-light">Express</button>
+                <button class="btn btn-sm btn-outline-light">React</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Skills Section -->
+<div class="container py-5">
+    <h3 class="section-title text-center mb-4">Skills</h3>
+
+    <div class="text-center">
+        <span class="badge bg-secondary m-1">HTML</span>
+        <span class="badge bg-secondary m-1">CSS</span>
+        <span class="badge bg-secondary m-1">Bootstrap</span>
+        <span class="badge bg-secondary m-1">JavaScript</span>
+        <span class="badge bg-secondary m-1">React</span>
+        <span class="badge bg-secondary m-1">Node</span>
+    </div>
+</div>
+
+<!-- Education Section -->
+<div class="container py-5">
+    <h3 class="section-title text-center mb-4">My Education</h3>
+    <p class="text-center text-secondary">
+        B.Sc in Software Engineering <br>
+        Yunnan University, China
+    </p>
+</div>
+
+<!-- Contact Section -->
+<div class="container py-5">
+    <h3 class="section-title text-center mb-4">Contact with Me</h3>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card card-custom p-4">
+                <input type="text" class="form-control mb-3" placeholder="Enter your name">
+                <input type="email" class="form-control mb-3" placeholder="Enter your email">
+                <textarea class="form-control mb-3" placeholder="Message"></textarea>
+                <button class="btn btn-custom w-100">Send</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-center py-4">
+    <p class="text-secondary mb-1">Copyright © 2026</p>
+    <small class="text-secondary">Made with MIM</small>
+</footer>
+
+</body>
+</html>
